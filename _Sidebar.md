@@ -15,3 +15,6 @@
 
 **Sprint 1**
 - [Pitch Sprint 1](Pitch-Sprint-1)
+
+**Sprint 2**
+- [Pitch Sprint 2](Pitch-Sprint-2)
