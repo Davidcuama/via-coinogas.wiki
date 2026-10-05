@@ -6,6 +6,7 @@
 - [1 · Generalidades](1-Generalidades-del-Proyecto)
 - [2 · Necesidades](2-Determinacion-de-Necesidades)
 - [3 · Story Map y Backlog](3-Story-Mapping-y-Backlog)
+- [Caso de Negocio](Caso-de-Negocio)
 
 **Gestión**
 - [Acuerdos con el cliente](Acuerdos-con-el-Cliente)
@@ -15,6 +16,11 @@
 
 **Sprint 1**
 - [Pitch Sprint 1](Pitch-Sprint-1)
+- [Casos de Prueba · Sprint 1](Casos-de-Prueba-Sprint-1)
 
 **Sprint 2**
 - [Pitch Sprint 2](Pitch-Sprint-2)
+- [Casos de Prueba · Sprint 2](Casos-de-Prueba---Sprint-2)
+- [Protocolo de Pruebas de Usabilidad](Protocolo-de-Pruebas-de-Usabilidad)
+- [Estrategia de Pruebas Automáticas](Estrategia-de-Pruebas-Automaticas)
+- [Analítica · Diccionario de Vistas](Analitica---Diccionario-de-Vistas)
