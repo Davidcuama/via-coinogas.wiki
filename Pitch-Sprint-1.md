@@ -83,3 +83,5 @@ El equipo entregó el 100% de lo comprometido salvo dos historias de la capa ana
 ## 6. Próximos pasos (Sprint 2)
 
 Sprint 2 se enfoca en lo que pidió el cliente -adjuntar archivos, un aviso de confirmación antes de enviar y un correo de confirmación al solicitante- además de cerrar la capa analítica pendiente (HU-29 y HU-30) y resolver las observaciones del Sprint 1.
+
+[[Casos-de-Prueba-Sprint-1]]
