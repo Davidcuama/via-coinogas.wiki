@@ -1,1 +1,0 @@
-[[Casos-de-Prueba-Sprint-1]]
