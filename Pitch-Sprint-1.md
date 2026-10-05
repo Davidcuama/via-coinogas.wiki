@@ -69,4 +69,17 @@ Al radicar se envía un correo al área de compras. El analista se entera sin te
 | Comprometido | 12 | 40 |
 | **Entregado del compromiso** | **10** | **30** |
 | No entregado | 2 | 10 |
-| Adelantado de
+| Adelantado de Sprint 2 / Backlog | 5 | 18 |
+| **Total entregado** | **15** | **48** |
+
+El equipo entregó el 100% de lo comprometido salvo dos historias de la capa analítica (HU-29 y HU-30, Power BI), que dependían de una decisión pendiente con el cliente sobre licenciamiento y pasaron a Sprint 2. A cambio, se adelantó trabajo que originalmente estaba planeado para Sprint 2 o para el backlog: la marca de calibración y reembolsable (HU-08), las especificaciones técnicas del ítem (HU-09), el cálculo de totales (HU-10), el guardado de borrador (HU-18) y la notificación por correo al área de compras (HU-19).
+
+---
+
+## 5. Lo que no se entregó
+
+- **HU-29 - Vistas analiticas y acceso de solo lectura** y **HU-30 - Tablero inicial de indicadores en Power BI**: quedaron condicionadas a confirmar con el cliente si Coinogas cuenta con licencias de Power BI. Pasan al Sprint 2.
+
+## 6. Próximos pasos (Sprint 2)
+
+Sprint 2 se enfoca en lo que pidió el cliente -adjuntar archivos, un aviso de confirmación antes de enviar y un correo de confirmación al solicitante- además de cerrar la capa analítica pendiente (HU-29 y HU-30) y resolver las observaciones del Sprint 1.
