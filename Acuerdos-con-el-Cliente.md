@@ -41,14 +41,21 @@ Reunión virtual de planificación sobre digitalización de compras. Duración r
 
 ---
 
+## Puntos resueltos
+
+| # | Punto | Respuesta del cliente | Consecuencia |
+|---|---|---|---|
+| 1 | **Licencias de Power BI.** ¿Coinogas cuenta con ellas y quién publicaría y mantendría el tablero? | **No hay licencias.** Confirmado en octubre de 2026. | HU-30 **no se cae**: se construye con Power BI Desktop, que es gratuito, y el archivo se versiona en el repositorio. Ninguno de sus criterios de aceptación exige el servicio en línea. Lo único que se pierde es que el cliente pueda abrir el tablero desde un navegador: para verlo necesita Power BI Desktop, que también es gratuito. Detalle en [[Tablero-de-Indicadores]]. |
+
+---
+
 ## Puntos abiertos
 
 Temas planteados que aún requieren confirmación del cliente:
 
 | # | Punto | Por qué importa |
 |---|---|---|
-| 1 | **Licencias de Power BI.** ¿Coinogas ya cuenta con ellas y quién publicará y mantendrá el tablero? | Si no hay licencias, HU-30 se cae y hay que reemplazarla por vistas dentro de la aplicación. |
-| 2 | **Qué decisión quiere tomar con el tablero.** Los indicadores propuestos se dedujeron del proceso, pero si el cliente tiene una pregunta concreta, las vistas se modelan distinto. | Cambiar las vistas después de HU-29 cuesta bastante más que definirlas bien de entrada. |
-| 3 | **Cifras de la operación.** Cuántos requerimientos se radican al mes, cuánto tarda la transcripción, cuántos se devuelven por estar incompletos. | La sustentación exige cifras que sustenten la problemática, y hoy solo hay descripciones cualitativas. |
-| 4 | **Panel de administración con credenciales.** El alcance excluye un login propio, pero el panel de Django sí exige credenciales. | Se asume aceptable porque no implica desarrollo adicional, pero debe confirmarse. |
-| 5 | **Cargos exactos de los interesados.** Las notas de la reunión no los precisan. | Necesario para la tabla de interesados del entregable. |
+| 1 | **Qué decisión quiere tomar con el tablero.** Los indicadores propuestos se dedujeron del proceso, pero si el cliente tiene una pregunta concreta, las vistas se modelan distinto. | Cambiar las vistas después de HU-29 cuesta bastante más que definirlas bien de entrada. |
+| 2 | **Cifras de la operación.** Cuántos requerimientos se radican al mes, cuánto tarda la transcripción, cuántos se devuelven por estar incompletos. | La sustentación exige cifras que sustenten la problemática, y hoy solo hay descripciones cualitativas. |
+| 3 | **Panel de administración con credenciales.** El alcance excluye un login propio, pero el panel de Django sí exige credenciales. | Se asume aceptable porque no implica desarrollo adicional, pero debe confirmarse. |
+| 4 | **Cargos exactos de los interesados.** Las notas de la reunión no los precisan. | Necesario para la tabla de interesados del entregable. |
