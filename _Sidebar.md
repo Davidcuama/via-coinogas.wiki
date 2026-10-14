@@ -24,3 +24,4 @@
 - [Protocolo de Pruebas de Usabilidad](Protocolo-de-Pruebas-de-Usabilidad)
 - [Estrategia de Pruebas Automáticas](Estrategia-de-Pruebas-Automaticas)
 - [Analítica · Diccionario de Vistas](Analitica-Diccionario-de-Vistas)
+- [Tablero de Indicadores](Tablero-de-Indicadores)
