@@ -7,6 +7,7 @@
 - [2 · Necesidades](2-Determinacion-de-Necesidades)
 - [3 · Story Map y Backlog](3-Story-Mapping-y-Backlog)
 - [Caso de Negocio](Caso-de-Negocio)
+- [Caso de Negocio V2](Caso-de-Negocio-V2)
 
 **Gestión**
 - [Acuerdos con el cliente](Acuerdos-con-el-Cliente)
