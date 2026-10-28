@@ -25,3 +25,7 @@
 - [Protocolo de Pruebas de Usabilidad](Protocolo-de-Pruebas-de-Usabilidad)
 - [Estrategia de Pruebas Automáticas](Estrategia-de-Pruebas-Automaticas)
 - [Analítica · Diccionario de Vistas](Analitica-Diccionario-de-Vistas)
+
+**Sprint 3 · Entrega Final**
+- [Resultados de Pruebas de Usabilidad](Resultados-de-Pruebas-de-Usabilidad)
+- [Manual de Usuario](Manual-de-Usuario)
