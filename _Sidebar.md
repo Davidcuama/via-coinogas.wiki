@@ -8,6 +8,7 @@
 - [3 · Story Map y Backlog](3-Story-Mapping-y-Backlog)
 - [Caso de Negocio](Caso-de-Negocio)
 - [Caso de Negocio V2](Caso-de-Negocio-V2)
+- [Caso de Negocio · Finanzas, Riesgos y Viabilidad](Caso-de-Negocio-Finanzas-Riesgos-y-Viabilidad)
 
 **Gestión**
 - [Acuerdos con el cliente](Acuerdos-con-el-Cliente)
@@ -27,5 +28,7 @@
 - [Analítica · Diccionario de Vistas](Analitica-Diccionario-de-Vistas)
 
 **Sprint 3 · Entrega Final**
+- [Pitch Sprint 3](Pitch-Sprint-3)
+- [Informe de Cierre](Informe-de-Cierre)
 - [Resultados de Pruebas de Usabilidad](Resultados-de-Pruebas-de-Usabilidad)
 - [Manual de Usuario](Manual-de-Usuario)
