@@ -86,7 +86,7 @@ Las pruebas no corren sobre SQLite en integración, sino sobre PostgreSQL real, 
 | **pip-audit** | Vulnerabilidades conocidas en las dependencias |
 | **pre-commit** | Ejecuta lo anterior antes de cada commit |
 
-**Un hallazgo real que vale la pena registrar:** fue la regla de seguridad de Ruff la que detectó la `SECRET_KEY` y la contraseña de base de datos escritas dentro de `settings.py`. Se movieron a variables de entorno. La herramienta encontró algo que la revisión humana había dejado pasar, que es exactamente para lo que sirve el análisis estático.
+**Hallazgo registrado durante el Sprint 1:** la regla de seguridad de Ruff detectó la `SECRET_KEY` y la contraseña de base de datos escritas dentro de `settings.py`. Ambas se movieron a variables de entorno.
 
 ### Gestión técnica del repositorio
 
@@ -125,9 +125,9 @@ Detalle completo del inventario, la matriz de probabilidad e impacto, la matriz 
 
 ### Los que se materializaron durante el proyecto
 
-Cinco riesgos ocurrieron de verdad, y conviene decirlo porque demuestra que el inventario no era teórico:
+Cinco de los riesgos identificados se materializaron durante la ejecución del proyecto:
 
-- **R3 · Licenciamiento.** El cliente confirmó que no tiene licencias de Power BI. Se resolvió construyendo el tablero con Power BI Desktop, que es gratuito, y exponiendo además los mismos indicadores dentro de la aplicación. **No costó un peso ni retrasó la entrega.**
+- **R3 · Licenciamiento.** El cliente confirmó que no cuenta con licencias de Power BI. Se resolvió construyendo el tablero con Power BI Desktop, que es gratuito, y exponiendo además los mismos indicadores dentro de la aplicación. Sin costo adicional y sin impacto en el cronograma.
 - **R4 · Migraciones.** Ocurrió al trabajar en paralelo. Se resolvió con un orden explícito de trabajo y la práctica de actualizar antes de generar una migración.
 - **R2 · Línea base.** Las cifras del proceso actual nunca llegaron. Se compensó haciendo que el sistema produzca su propia medición desde el primer día.
 - **R5 · Permisos.** Se comprobó que no tiene solución en un repositorio de cuenta personal. Se aceptó conscientemente y se dejó la recomendación.

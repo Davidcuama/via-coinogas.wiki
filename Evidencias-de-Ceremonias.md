@@ -16,7 +16,7 @@ El equipo trabajó con una cadencia sostenida durante los tres sprints:
 | Sprint Review | Al cierre de cada sprint | Sesión con el cliente |
 | Retrospectiva | Al cierre de cada sprint | Reunión interna |
 
-> **Sobre el medio con el cliente.** La interlocución con Coinogas se sostuvo principalmente por mensajería escrita y no por videollamada, salvo la sesión de levantamiento inicial. Es lo que permitió mantener la frecuencia semanal sin depender de la agenda del cliente, y de ahí salieron las decisiones registradas en [[Acuerdos-con-el-Cliente]].
+La interlocución con Coinogas se sostuvo por mensajería escrita, salvo la sesión de levantamiento inicial. Las decisiones derivadas de ese contacto están registradas en [[Acuerdos-con-el-Cliente]].
 
 ---
 

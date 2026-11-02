@@ -8,15 +8,15 @@ Resultados del Sprint 3 y cierre del proyecto VIA Compras para Coinogas. Las cif
 
 El Sprint 2 cerró el circuito completo de gestión: radicar, recibir, filtrar, cambiar de estado, devolver con observaciones y corregir. El producto ya hacía lo esencial.
 
-Lo que quedaba era de otra naturaleza: **no construir más, sino poder entregarlo**. Un sistema que solo corre en el computador de un desarrollador no reemplaza a nada. Y quedaban cuatro historias del backlog sin entregar, todas de prioridad media o baja.
+Quedaba pendiente ponerlo a disposición del cliente: un sistema que solo corre en un entorno de desarrollo no reemplaza al proceso actual. Además quedaban cuatro historias del backlog sin entregar, todas de prioridad media o baja.
 
 ---
 
 ## 2. Objetivo del Sprint 3
 
-> Concluir y pulir el producto: entregar los indicadores que faltaban, desplegar la aplicación en una nube pública para que el cliente pueda usarla de verdad, validar la interfaz con usuarios reales y dejar la documentación que permita operarla y mantenerla sin el equipo que la construyó.
+> Concluir y pulir el producto: entregar los indicadores que faltaban, desplegar la aplicación en una nube pública para ponerla a disposición del cliente, validar la interfaz con usuarios reales y dejar la documentación que permita operarla y mantenerla sin el equipo que la construyó.
 
-El documento maestro lo dice explícitamente: en este sprint **se esperan avances menores a nivel de desarrollo**. El peso está en el cierre.
+El sprint concentra su peso en el cierre del producto más que en nuevo desarrollo.
 
 ---
 
@@ -96,7 +96,7 @@ Se dejan en el backlog con su estimación y su épica, listas para un eventual S
 
 **El sistema reemplaza el Excel y el correo para el ciclo completo de un requerimiento de compra**, desde que el solicitante lo diligencia hasta que el área de compras lo cierra o lo devuelve. Eso era el objetivo del producto y está cumplido.
 
-Quedan **dos condiciones para un uso productivo responsable**, y conviene decirlas sin adornos:
+Quedan **dos condiciones para un uso productivo**:
 
 1. **Definir una política de respaldo de la base de datos.** Es el único riesgo que queda abierto y el de mayor impacto: cuando la operación abandone el Excel, este sistema pasa a ser el único registro del histórico de compras.
 2. **Obtener las cifras de la operación actual** para medir la mejora contra una línea base real. Los indicadores del sistema ya producen el dato hacia adelante, pero falta el punto de partida.

@@ -50,7 +50,7 @@ Se entregaron **62 puntos sobre un compromiso de 47**. Tres de las 17 historias 
 - **HU-20 y HU-21 · Bandeja con filtros.** Una sola pantalla con todo lo radicado, filtrable por estado, área, prioridad y rango de fechas, y ordenable para decidir qué atender primero.
 - **HU-22 · Ficha completa.** El detalle íntegro de cada requerimiento, con sus ítems, especificaciones y adjuntos.
 - **HU-23 · Gestión de estados.** Cada requerimiento avanza por estados con su bitácora, y las transiciones se validan contra el estado que hay en la base de datos.
-- **HU-24 · Devolución con observaciones.** Compras devuelve indicando qué falta; el solicitante lo ve destacado en su pantalla, lo corrige y lo reenvía. **Aquí se cierra el circuito**: un formato incompleto ya no se queda trabado en un correo que nadie contesta.
+- **HU-24 · Devolución con observaciones.** Compras devuelve indicando qué falta; el solicitante lo ve destacado en su pantalla, lo corrige y lo reenvía. Con esta historia el circuito de gestión queda cerrado: un formato incompleto deja de quedarse detenido en un correo sin respuesta.
 - **HU-25 · Histórico del solicitante.** Cada quien consulta y busca lo que radicó, con el estado de cada solicitud, sin llamar a compras.
 
 ### La capa analítica, que venía pendiente del Sprint 1

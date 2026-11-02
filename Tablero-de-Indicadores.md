@@ -22,7 +22,7 @@ La conexión a PostgreSQL y el diccionario de campos están en [[Analitica-Dicci
 
 Lo único que se pierde sin licencias es que el cliente pueda abrir el tablero desde un navegador. Para verlo necesita Power BI Desktop —que es gratis— y el archivo. En la sustentación se proyecta desde el equipo del equipo.
 
-> Conviene confirmar los términos de licenciamiento vigentes de Microsoft al momento de la entrega, porque cambian.
+Los términos de licenciamiento de Microsoft cambian con el tiempo y deben verificarse al momento de cada entrega.
 
 ---
 
@@ -38,7 +38,7 @@ Los criterios de aceptación traducidos a visuales concretos y a los campos que 
 | Filtrar por rango de fechas y por área sin recargar | Segmentadores | `fecha_solicitud`, `area` |
 | Los datos coinciden con la bandeja para el mismo periodo | — | Se verifica contra la bandeja |
 
-Vale la pena agregar dos tarjetas de resumen aunque no las pida el criterio —**total de requerimientos** y **total estimado**—. Es lo primero que mira un analista al abrir un tablero.
+El tablero incluye además dos tarjetas de resumen, **total de requerimientos** y **total estimado**, como primer nivel de lectura.
 
 ---
 
@@ -144,7 +144,7 @@ Si no coinciden, lo más probable es que el CSV sea de antes de la última radic
 
 Guardar como `analitica/tablero-indicadores.pbix` dentro del repositorio.
 
-> Un `.pbix` es un archivo binario: Git no puede mostrar diferencias ni fusionar dos versiones. Si dos personas lo editan a la vez, una de las dos pierde el trabajo. Mientras lo mantenga una sola persona no hay problema, pero conviene avisar en el canal del equipo antes de tocarlo.
+> Un `.pbix` es un archivo binario: Git no puede mostrar diferencias ni fusionar dos versiones. Si dos personas lo editan simultáneamente, uno de los dos cambios se pierde. El archivo lo mantiene una sola persona, y cualquier modificación se anuncia antes en el canal del equipo.
 
 ---
 

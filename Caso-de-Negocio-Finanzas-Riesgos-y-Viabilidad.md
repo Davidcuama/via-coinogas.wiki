@@ -2,7 +2,7 @@
 
 Secciones 4, 5 y 6 del Caso de Negocio, cerradas para la entrega final del Sprint 3. Las secciones 1 a 3 están en [[Caso-de-Negocio-V2]].
 
-> **Sobre las cifras.** El proyecto es académico y no tuvo presupuesto real ejecutado: las tablas de la sección 4 son **estimaciones** y cada una declara la base sobre la que se calculó. Donde no hay un dato verificable, se dice.
+Las tablas de la sección 4 son estimaciones. Cada una declara la base de cálculo utilizada.
 
 ---
 
@@ -33,7 +33,9 @@ Lo que costaría llevar VIA Compras desde cero hasta ponerlo en producción, val
 | No aplica: desarrollo a la medida para un cliente único | — | — | — | **$0** |
 | | | | **TOTAL** | **$25.248.000** |
 
-**Lo que explica que el total sea casi todo personal:** el proyecto se construyó íntegramente sobre software libre. Django, PostgreSQL, Bootstrap, Ruff y las GitHub Actions no cuestan licencia, y Power BI Desktop es gratuito. El registro de soporte lógico ante la Dirección Nacional de Derecho de Autor no tiene costo para el trámite en línea. **No hay un solo peso de licenciamiento en el presupuesto**, y esa fue una decisión de arquitectura, no una casualidad.
+El presupuesto no contempla costo de licenciamiento. El proyecto se construyó íntegramente sobre software libre: Django, PostgreSQL, Bootstrap, Ruff y GitHub Actions no cuestan licencia, y Power BI Desktop es gratuito. El registro de soporte lógico ante la Dirección Nacional de Derecho de Autor no tiene costo para el trámite en línea.
+
+El 99,8% del presupuesto de pre-operación corresponde a personal.
 
 ## 4.2 Presupuesto de operación
 
@@ -72,7 +74,7 @@ Asociados al volumen de uso.
 
 ## 5.1 Inventario de riesgos
 
-Riesgos identificados durante los tres sprints. Los marcados como **materializado** ocurrieron de verdad durante el proyecto.
+Riesgos identificados durante los tres sprints. La última columna indica cuáles se materializaron durante la ejecución.
 
 | Código | Riesgo | Descripción | ¿Se materializó? |
 |---|---|---|---|
@@ -99,7 +101,7 @@ Ubicación de cada riesgo según la probabilidad estimada y el impacto sobre el 
 | **Poco probable** | | **R6** · Riesgo bajo | | **R8** · Riesgo moderado | **R9** · Riesgo alto |
 | **Raro** | | | | | |
 
-**Lectura de la matriz.** No hay riesgos extremos. El de mayor severidad es **R9 (pérdida de datos)**: aunque es poco probable, su impacto es catastrófico porque el sistema es el único registro del histórico una vez se abandona el Excel. Los cuatro riesgos que se materializaron (R2, R3, R4, R5, R7) caen en las bandas moderada y baja, que es consistente con que ninguno comprometió la entrega.
+El inventario no registra riesgos extremos. El de mayor severidad es **R9 · pérdida de datos**: de probabilidad baja e impacto catastrófico, dado que el sistema es el único registro del histórico una vez la operación abandona el Excel. Los riesgos materializados (R2, R3, R4, R5 y R7) se ubican en las bandas moderada y baja.
 
 ## 5.3 Matriz RACI
 
@@ -116,7 +118,9 @@ Nivel de involucramiento en la gestión de riesgos. **R**: ejecuta · **A**: res
 | 7. Decidir sobre riesgos de alcance y licenciamiento | **R** | **C** | **I** | **A** | **I** |
 | 8. Aceptar el riesgo residual | **R** | **C** | **I** | **A** | **I** |
 
-**Dos filas que vale la pena explicar.** En las actividades 7 y 8 el **cliente es quien responde (A)**, no el equipo: decidir si se asume el costo de unas licencias o si se tolera un riesgo residual es una decisión de negocio de Coinogas, no técnica. El equipo recomienda y ejecuta, pero no decide. En la actividad 4 los desarrolladores son a la vez **R y A** porque las mitigaciones técnicas se ejecutan y se responden dentro del mismo rol.
+En las actividades 7 y 8 la responsabilidad final (A) recae en el cliente: asumir el costo de un licenciamiento o tolerar un riesgo residual son decisiones de negocio de Coinogas. El equipo recomienda y ejecuta.
+
+En la actividad 4 los desarrolladores figuran como R y A, dado que las mitigaciones técnicas se ejecutan y se responden dentro del mismo rol.
 
 ## 5.4 Estrategias de mitigación
 
@@ -169,7 +173,7 @@ Los elementos que sustentan la viabilidad técnica:
 | Costo de operación anual | $10.440.000 |
 | **Costo del primer año** | **$35.688.000** |
 
-**El beneficio no es una proyección de ingresos**, porque VIA Compras no se vende: es una herramienta interna. El retorno está en el costo que elimina.
+VIA Compras es una herramienta interna y no genera ingresos. El retorno está en el costo que elimina.
 
 Los tres ahorros que el propio cliente describió:
 
@@ -185,7 +189,7 @@ Los tres ahorros que el propio cliente describió:
 
 La inversión del primer año, estimada en **$35.688.000**, es casi toda trabajo humano: el 71% es el desarrollo inicial y el 24% es mantenimiento. La infraestructura cuesta menos de $200.000 al mes y el costo marginal por requerimiento es despreciable, de modo que **el sistema escala en volumen sin que el costo crezca**.
 
-Quedan dos condiciones para un despliegue productivo responsable, y conviene decirlas sin adornos:
+Quedan dos condiciones para un despliegue productivo:
 
 - **Definir una política de respaldo** de la base de datos (R9). Es la única mitigación que sigue abierta y la más importante: el sistema pasa a ser el único registro del histórico de compras.
 - **Obtener las cifras de la operación actual** (R2) para poder medir la mejora contra una línea base real.
