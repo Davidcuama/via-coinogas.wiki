@@ -29,6 +29,8 @@ Este sistema reemplaza de manera definitiva el diligenciamiento manual del forma
    - [3.2 Consulta de la ficha completa del requerimiento](#32-consulta-de-la-ficha-completa-del-requerimiento)
    - [3.3 Cambio de estado de un requerimiento](#33-cambio-de-estado-de-un-requerimiento)
    - [3.4 Devolución al solicitante con observaciones](#34-devolución-al-solicitante-con-observaciones)
+   - [3.5 Exportar la bandeja a Excel](#35-exportar-la-bandeja-a-excel)
+   - [3.6 Bitácora de cambios (solo Administrador)](#36-bitácora-de-cambios-solo-administrador)
 4. [Módulo de Analítica y Tablero de Indicadores](#4-módulo-de-analítica-y-tablero-de-indicadores)
    - [4.1 Consulta de indicadores en la aplicación web](#41-consulta-de-indicadores-en-la-aplicación-web)
    - [4.2 Indicador de Tiempo Promedio de Atención](#42-indicador-de-tiempo-promedio-de-atención)
@@ -42,8 +44,8 @@ Este sistema reemplaza de manera definitiva el diligenciamiento manual del forma
 ## 1. Primeros Pasos e Ingreso al Sistema
 
 Para acceder a VIA Coinogas:
-1. Abra su navegador web (Google Chrome, Microsoft Edge o Safari en móvil) e ingrese a la dirección corporativa: `https://compras.coinogas.com/` (o dirección local suministrada por el área de TI).
-2. En la pantalla de bienvenida, haga clic en el botón **«Ingresar»**.
+1. Abra su navegador web (Google Chrome, Microsoft Edge o Safari en móvil) e ingrese a **[https://100-59-66-253.sslip.io](https://100-59-66-253.sslip.io)**.
+2. En la pantalla de bienvenida, haga clic en el botón **«Ingresar al sistema»**.
 3. Ingrese su usuario corporativo y contraseña asignada.
 
 ![Pantalla de inicio de sesión de VIA Coinogas](captura-01-login.png)
@@ -51,6 +53,7 @@ Para acceder a VIA Coinogas:
 Una vez autenticado:
 * Los **Solicitantes** serán dirigidos directamente al formulario de radicación de requerimientos.
 * Los **Analistas de Compras** ingresarán directamente a su bandeja de gestión de solicitudes.
+* Los **Administradores** ingresarán al panel de administración, donde se gestionan cuentas, áreas y centros de costo.
 
 ---
 
@@ -95,7 +98,7 @@ Para solicitar materiales, repuestos o servicios:
 VIA Coinogas permite adjuntar fotos de la placa de los equipos o fichas en PDF para evitar cotizaciones equivocadas:
 
 1. En la parte inferior del formulario de radicación, localice la sección **«Documentos y fotos de soporte»**.
-2. **Desde el computador:** Arrastre los archivos o haga clic en «Seleccionar archivos». Puede subir hasta 5 archivos (máximo 10 MB cada uno) en formatos PDF, JPG, PNG o Excel.
+2. **Desde el computador:** Arrastre los archivos o haga clic en «Seleccionar archivos». Puede subir hasta 10 archivos (máximo 10 MB cada uno): fotos en JPG, PNG, WEBP o HEIC (el formato de las fotos de iPhone), y documentos en PDF, Word o Excel.
 3. **Desde el celular:** Pulse el botón verde **«Tomar foto con la cámara»**. La cámara del teléfono se abrirá directamente para capturar el repuesto en campo o almacén.
 4. Antes de enviar, verá las miniaturas de sus imágenes cargadas. Si se equivocó en una foto, haga clic en la «X» para removerla.
 
@@ -177,12 +180,12 @@ Al hacer clic en el consecutivo de cualquier requerimiento en la bandeja, se des
 
 ### 3.3 Cambio de estado de un requerimiento
 Desde la ficha técnica, el analista actualiza el progreso de la compra:
-1. En el recuadro **«Cambiar estado»**, seleccione la fase siguiente según el flujo permitido:
+1. En el recuadro **«Estado y seguimiento»**, escriba si quiere una observación para dejar constancia en la historia (ej. *«Enviado a cotizar con 3 proveedores»*). Es opcional.
+2. Haga clic en el botón del estado al que quiere pasar, por ejemplo **«Pasar a «En cotización»»**. Solo aparecen los botones de los estados permitidos desde el estado actual:
    * De *Radicado* $\rightarrow$ *En revisión*
    * De *En revisión* $\rightarrow$ *En cotización*
    * De *En cotización* $\rightarrow$ *Cerrado* (al emitir la orden de compra)
-2. Ingrese una observación opcional si desea dejar constancia en la bitácora (ej. *«Enviado a cotizar con 3 proveedores»*).
-3. Haga clic en **«Guardar cambio»**. El estado se actualizará de inmediato para todo el equipo.
+3. El estado se actualiza de inmediato para todo el equipo y queda en la historia del requerimiento. Un requerimiento cerrado ya no admite cambios.
 
 ![Formulario de transición de estado en la ficha técnica](captura-11-cambio-estado.png)
 
@@ -190,12 +193,22 @@ Desde la ficha técnica, el analista actualiza el progreso de la compra:
 
 ### 3.4 Devolución al solicitante con observaciones
 Si el requerimiento carece de información suficiente:
-1. En la ficha técnica, despliegue la sección **«Devolver requerimiento al solicitante»**.
-2. Redacte la **Observación detallada** explicando con precisión qué debe corregirse (mínimo 10 caracteres).
-3. Haga clic en **«Devolver requerimiento»**.
+1. En la ficha técnica, despliegue la sección **«Devolver al solicitante»**.
+2. En **«¿Qué falta o qué hay que corregir?»**, explique con precisión qué debe corregirse (mínimo 10 caracteres). El solicitante la recibe por correo, con el enlace para corregir.
+3. Haga clic en el botón **«Devolver al solicitante»**.
 4. El sistema notificará de inmediato al solicitante y bloqueará la gestión en compras hasta que regrese corregido.
 
 ![Sección de devolución con observación obligatoria](captura-12-devolver.png)
+
+### 3.5 Exportar la bandeja a Excel
+1. En la bandeja, aplique los filtros que necesite (estado, área, prioridad, fechas).
+2. Haga clic en **«Exportar a Excel»**.
+3. Se descarga un archivo `.xlsx` con exactamente los requerimientos que tiene filtrados en pantalla: consecutivo, estado, fechas, solicitante, área, centro de costo, prioridad, número de ítems, total estimado y justificación.
+
+### 3.6 Bitácora de cambios (solo Administrador)
+1. Haga clic en **«Bitácora»** en la barra superior. El enlace solo aparece para el perfil Administrador.
+2. Verá todos los cambios de estado de todos los requerimientos, del más reciente al más antiguo, con quién los hizo, cuándo y su observación.
+3. Filtre por consecutivo, por quién hizo el cambio, por el nuevo estado o por rango de fechas.
 
 ---
 
@@ -233,12 +246,9 @@ Al hacer clic en **«Indicadores»** en la barra superior (`/requerimientos/indi
   * **Por mes de radicación:** Permite validar si la digitalización redujo los errores de diligenciamiento en el tiempo.
 
 ### 4.4 Conexión con Power BI Desktop (HU-30)
-Para análisis gerenciales o reportes de dirección ejecutiva:
-1. El equipo puede ejecutar el comando:
-   ```bash
-   python manage.py exportar_analitica
-   ```
-2. El sistema vuelca los datos en archivos CSV codificados en `UTF-8 con BOM` bajo la carpeta `analitica/`:
+Para análisis gerenciales o reportes de dirección ejecutiva. Los datos del tablero se actualizan solos todos los días a las 6:00 a. m. (HU-33):
+1. En **«Indicadores»**, revise arriba la fecha de la **última actualización**. Si la última actualización falló, verá un aviso amarillo: informe al administrador del sistema.
+2. Haga clic en **«Descargar datos (.zip)»** y descomprima el archivo en la carpeta donde tiene el tablero, reemplazando los archivos anteriores. Trae seis archivos CSV:
    * `analitica_requerimientos.csv`
    * `analitica_items.csv`
    * `analitica_tiempo_atencion.csv`
@@ -263,7 +273,7 @@ Sí. El precio unitario de referencia es opcional. Si no lo conoce, déjelo en b
 Por regla de negocio, la fecha requerida de recepción no puede ser anterior a la fecha actual de solicitud. Asegúrese de ingresar una fecha futura con margen prudente para cotizar y transportar los bienes.
 
 ### ¿Cuántas fotografías puedo adjuntar y de qué tamaño?
-Puede adjuntar hasta **5 archivos** por requerimiento (fotografías en JPG/PNG, fichas en PDF o cotizaciones en Excel), con un tamaño máximo de **10 MB por archivo**.
+Puede adjuntar hasta **10 archivos** por requerimiento (fotografías en JPG, PNG, WEBP o HEIC; fichas y cotizaciones en PDF, Word o Excel), con un tamaño máximo de **10 MB por archivo**.
 
 ### ¿Qué significa el consecutivo REQ-2026-0015?
 Es el número único oficial de su solicitud ante Coinogas. El primer segmento indica el tipo de documento (`REQ`), el segundo el año calendario (`2026`) y el tercero un contador secuencial protegido contra duplicados.

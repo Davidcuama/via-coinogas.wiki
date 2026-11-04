@@ -47,12 +47,25 @@ Más los entregables de cierre que no son historias de usuario: **despliegue en 
 
 Ambos indicadores se expusieron además **dentro de la aplicación**, no solo en el tablero de Power BI, de modo que el área de compras los consulta entrando donde ya entra.
 
+### Consulta y trazabilidad
+
+- **HU-26 · Exportación a Excel.** Desde la bandeja, el analista descarga en `.xlsx` exactamente lo que tiene filtrado en pantalla. Alimenta los reportes del área sin transcribir nada.
+- **HU-28 · Bitácora de cambios.** El administrador ve en una sola pantalla todos los cambios de estado del sistema, con quién los hizo, cuándo y su observación, filtrables por consecutivo, usuario, estado y fechas.
+
+### El tablero se actualiza solo
+
+- **HU-33 · Actualización programada.** Todos los días a las 6:00 a. m. el servidor regenera los datos que lee Power BI. Si una corrida falla, se conservan completos los del día anterior y la página de indicadores lo avisa. El analista descarga los datos desde la aplicación y en Power BI solo pulsa *Actualizar*. Como el cliente no tiene licencias del servicio de Power BI, esta era la forma de que el tablero no dependiera de que alguien corriera un comando.
+
+### La aplicación, en la nube
+
+- **Desplegada en AWS EC2** con HTTPS: **[https://100-59-66-253.sslip.io](https://100-59-66-253.sslip.io)**. Respaldo diario automático de la base, actualización con vuelta atrás si algo falla y las cuentas del cliente ya creadas. El proceso y sus decisiones están en [[Despliegue-en-AWS]].
+
 ### Calidad al cierre
 
 | | |
 |---|---|
-| Pruebas automatizadas | **384** |
-| Pull requests fusionados | **38** |
+| Pruebas automatizadas | **424** |
+| Pull requests fusionados | **41** |
 | Migraciones versionadas | 14 |
 | Protección de `main` | Activa, aplica también a administradores |
 
@@ -60,16 +73,15 @@ Ambos indicadores se expusieron además **dentro de la aplicación**, no solo en
 
 | | |
 |---|---:|
-| Historias entregadas | **33 de 37** |
-| Story points entregados | **108 de 124 (87%)** |
+| Historias entregadas | **36 de 37** |
+| Story points entregados | **121 de 124 (98%)** |
 
 ---
 
 ## 5. Los entregables de cierre
 
-> Esta sección se completa con el enlace del despliegue y el resumen de las pruebas de usabilidad una vez estén ejecutadas.
-
-- **Despliegue en nube pública** — el enlace va en esta página y en el README del repositorio, con el proceso documentado.
+- **Despliegue en nube pública** — **[https://100-59-66-253.sslip.io](https://100-59-66-253.sslip.io)**, en AWS EC2 con HTTPS. El enlace está también en el README del repositorio, y el proceso documentado en [[Despliegue-en-AWS]].
+- **Casos de prueba del sprint** — ver [[Casos-de-Prueba-Sprint-3]].
 - **Resultados de pruebas de usabilidad** — ejecución del protocolo diseñado en el Sprint 2 con usuarios finales. Ver [[Resultados-de-Pruebas-de-Usabilidad]].
 - **Manual de usuario** — guía por tipo de usuario, con capturas. Ver [[Manual-de-Usuario]].
 - **Caso de negocio final** — finanzas, riesgos, matriz RACI y viabilidad. Ver [[Caso-de-Negocio-Finanzas-Riesgos-y-Viabilidad]].
@@ -79,16 +91,13 @@ Ambos indicadores se expusieron además **dentro de la aplicación**, no solo en
 
 ## 6. Lo que no se entregó
 
-Cuatro historias del backlog del producto quedan sin entregar, todas de prioridad media o baja, y **ninguna es condición para operar el sistema**:
+Las cinco historias comprometidas en el sprint se entregaron. Del backlog del producto queda **una sola historia**, que no estaba comprometida en este sprint y **no es condición para operar el sistema**:
 
 | Historia | Puntos | Prioridad |
 |---|---:|---|
-| HU-26 · Exportación del consolidado a Excel | 5 | Media |
-| HU-28 · Bitácora de cambios | 5 | Baja |
 | HU-27 · Parametrización de áreas y prioridades | 3 | Media |
-| HU-33 · Actualización programada del tablero | 3 | Baja |
 
-Se dejan en el backlog con su estimación y su épica, listas para un eventual Sprint 4.
+Hoy las áreas, los centros de costo y las prioridades se mantienen desde el panel de administración. La historia queda en el backlog con su estimación y su épica, lista para un eventual Sprint 4.
 
 ---
 
@@ -98,11 +107,11 @@ Se dejan en el backlog con su estimación y su épica, listas para un eventual S
 
 Quedan **dos condiciones para un uso productivo**:
 
-1. **Definir una política de respaldo de la base de datos.** Es el único riesgo que queda abierto y el de mayor impacto: cuando la operación abandone el Excel, este sistema pasa a ser el único registro del histórico de compras.
+1. **Completar la política de respaldo de la base de datos.** El servidor ya respalda la base todos los días; falta copiar esos respaldos fuera del servidor y probar una restauración completa. Es el riesgo de mayor impacto: cuando la operación abandone el Excel, este sistema pasa a ser el único registro del histórico de compras.
 2. **Obtener las cifras de la operación actual** para medir la mejora contra una línea base real. Los indicadores del sistema ya producen el dato hacia adelante, pero falta el punto de partida.
 
 Ninguna de las dos impide operar, y ambas están documentadas con responsable sugerido en el [[Informe-de-Cierre]].
 
 ---
 
-_[[Pitch-Sprint-1]] · [[Pitch-Sprint-2]] · [[Informe-de-Cierre]]_
+_[[Pitch-Sprint-1]] · [[Pitch-Sprint-2]] · [[Informe-de-Cierre]] · [[Despliegue-en-AWS]] · [[Casos-de-Prueba-Sprint-3]]_

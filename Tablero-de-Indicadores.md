@@ -60,7 +60,17 @@ Escribe `analitica/analitica_requerimientos.csv` y `analitica/analitica_items.cs
 
 > Los CSV no se versionan: son un volcado regenerable. El `.pbix` sí, porque en modo *Importar* guarda los datos dentro y el tablero se ve al abrirlo aunque no haya CSV.
 
-En producción el tablero se conecta directo a PostgreSQL con el rol de solo lectura (ver [[Analitica-Diccionario-de-Vistas]]). Cambiar la fuente de datos de CSV a PostgreSQL es una operación de un minuto en Power BI y no obliga a rehacer los visuales.
+### En producción: actualización programada (HU-33)
+
+En el servidor nadie tiene que correr el comando. Todos los días a las **6:00 a. m.** una tarea programada ejecuta `manage.py actualizar_tablero`, que regenera los seis CSV y arma con ellos un paquete `.zip`. Si una corrida falla, se conservan completos los datos del día anterior.
+
+Power BI Desktop corre en el computador de quien consulta el tablero y no llega a la base del servidor: abrir PostgreSQL a internet no es una opción. Por eso los datos se descargan desde la propia aplicación:
+
+1. Entrar a **Indicadores**. Arriba se ve la fecha de la última actualización, y un aviso si la última corrida falló.
+2. Pulsar **Descargar datos (.zip)** y descomprimirlo en la carpeta `analitica/` junto al `.pbix`, reemplazando los CSV anteriores.
+3. En Power BI, **Actualizar**.
+
+La conexión directa a PostgreSQL con el rol de solo lectura (ver [[Analitica-Diccionario-de-Vistas]]) sigue disponible para un equipo dentro de la red del servidor, y cambiar la fuente de CSV a PostgreSQL es una operación de un minuto en Power BI que no obliga a rehacer los visuales.
 
 ---
 

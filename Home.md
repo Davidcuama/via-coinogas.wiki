@@ -1,3 +1,5 @@
+> **VIA Compras está en línea: [https://100-59-66-253.sslip.io](https://100-59-66-253.sslip.io)** · Desplegada en AWS EC2 con HTTPS. Cómo está montada: [[Despliegue-en-AWS]].
+
 # Proyecto Integrador 2 - Documento Maestro (Sprint 0)
 
 ## Notas Importantes e Instrucciones de Entrega

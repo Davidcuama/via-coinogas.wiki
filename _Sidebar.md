@@ -27,8 +27,13 @@
 - [Estrategia de Pruebas Automáticas](Estrategia-de-Pruebas-Automaticas)
 - [Analítica · Diccionario de Vistas](Analitica-Diccionario-de-Vistas)
 
+**Aplicación en línea**
+- [100-59-66-253.sslip.io](https://100-59-66-253.sslip.io)
+- [Despliegue en AWS](Despliegue-en-AWS)
+
 **Sprint 3 · Entrega Final**
 - [Pitch Sprint 3](Pitch-Sprint-3)
+- [Casos de Prueba · Sprint 3](Casos-de-Prueba-Sprint-3)
 - [Informe de Cierre](Informe-de-Cierre)
 - [Resultados de Pruebas de Usabilidad](Resultados-de-Pruebas-de-Usabilidad)
 - [Manual de Usuario](Manual-de-Usuario)
